@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Barlow', system-ui, sans-serif;
+  background: #f3f5f7;
+  color: #14171c;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+h1, h2, h3, h4 { font-family: 'Barlow Semi Condensed', system-ui, sans-serif; letter-spacing: -0.01em; }
+::selection { background: #ffc20e; color: #14171c; }
+:focus-visible { outline: 3px solid #ffc20e; outline-offset: 2px; }
+.on-light :focus-visible { outline-color: #0b5cad; }
+
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3.5 font-semibold transition-all duration-200 active:scale-[.97] disabled:opacity-60; }
+  .btn-sign { @apply btn bg-sign-500 text-asphalt-900 hover:bg-sign-400; }
+  .btn-dark { @apply btn bg-asphalt-900 text-white hover:bg-asphalt-700; }
+  .btn-line { @apply btn border border-asphalt-900/25 text-asphalt-900 hover:bg-asphalt-900 hover:text-white; }
+  .field { @apply w-full rounded-lg border border-line bg-white px-4 py-3 text-asphalt-900 outline-none transition placeholder:text-asphalt-400 focus:border-bav-500 focus:ring-4 focus:ring-bav-500/15; }
+  .board-field { @apply w-full rounded-md border border-asphalt-600 bg-asphalt-800 px-3 py-2.5 text-white outline-none transition focus:border-sign-500 focus:ring-4 focus:ring-sign-500/20 [color-scheme:dark]; }
+}
+
+@media print {
+  header, footer, .no-print { display: none !important; }
+  body { background: #fff; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
