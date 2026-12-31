@@ -10,7 +10,7 @@ export default function Legal({ kind }) {
   const { L, lang } = useLang()
   const isImp = kind === 'impressum'
   const title = isImp ? L('Impressum', 'Legal notice') : L('Datenschutzerklärung', 'Privacy policy')
-  useSEO(`${title} – AARWE Carentel`, '')
+  useSEO(`${title} – ARWE Carrental`, '')
   return (
     <>
       <PageHeader title={title} />

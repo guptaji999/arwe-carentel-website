@@ -1,4 +1,4 @@
-# AARWE Carentel – Car Rental Website (Munich Airport)
+# ARWE Carrental – Car Rental Website (Munich Airport)
 
 React + Vite + Tailwind CSS + Framer Motion. German and English (switch in the navbar).
 

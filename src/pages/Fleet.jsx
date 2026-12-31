@@ -22,7 +22,7 @@ export default function Fleet() {
   const [sort, setSort] = useState('price-asc')
   const [mobileOpen, setMobileOpen] = useState(false)
 
-  useSEO(L('Fahrzeugflotte & Preise – AARWE Carentel', 'Fleet and prices – AARWE Carentel'), L('Economy, Limousine, SUV, Luxus und Premium mieten am Flughafen München. Tagespreise in Euro.', 'Rent economy, sedan, SUV, luxury and premium cars at Munich Airport. Daily prices in euros.'))
+  useSEO(L('Fahrzeugflotte & Preise – ARWE Carrental', 'Fleet and prices – ARWE Carrental'), L('Economy, Limousine, SUV, Luxus und Premium mieten am Flughafen München. Tagespreise in Euro.', 'Rent economy, sedan, SUV, luxury and premium cars at Munich Airport. Daily prices in euros.'))
 
   const setParam = (k, v) => {
     const p = new URLSearchParams(params)

@@ -3,14 +3,14 @@
 //  Items marked  TODO-CLIENT  must be confirmed / replaced by the client before going live.
 // ─────────────────────────────────────────────────────────────
 export const SITE = {
-  brand: 'AARWE Carentel',
-  legalName: 'AARWE CARENTEL SERVICES GMBH',
+  brand: 'ARWE Carrental',
+  legalName: 'ARWE CARRENTAL SERVICE GMBH',
   street: 'Terminalstraße Mitte 18',
   city: '85356 München-Flughafen',
   country: { de: 'Deutschland', en: 'Germany' },
   register: 'Amtsgericht München HRB 196527',
   phone: '+49 89 0000 0000', // TODO-CLIENT: real phone number (this is the placeholder from the current site)
-  email: 'info@aarwe-carentel.de', // TODO-CLIENT: booking requests and contact messages are sent to this address
+  email: 'info@arwecarental.de', // TODO-CLIENT: booking requests and contact messages are sent to this address
   managingDirector: '[TODO-CLIENT: Geschäftsführer]',
   vatId: '[TODO-CLIENT: USt-IdNr.]',
   mapQuery: 'Terminalstraße Mitte 18, 85356 München-Flughafen',

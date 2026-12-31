@@ -59,7 +59,7 @@ function Why() {
   return (
     <section className="bg-white py-20">
       <div className="mx-auto max-w-7xl px-5">
-        <h2 className="text-4xl font-bold md:text-5xl">{L('Warum AARWE', 'Why AARWE')}</h2>
+        <h2 className="text-4xl font-bold md:text-5xl">{L('Warum ARWE', 'Why ARWE')}</h2>
         <div className="mt-10 divide-y divide-line border-y border-line">
           {items.map((it) => (
             <div key={it.t} className="grid items-center gap-5 py-7 md:grid-cols-[88px_1fr_1.4fr]">
@@ -165,7 +165,7 @@ function FaqSection() {
 
 export default function Home() {
   const { L } = useLang()
-  useSEO(L('AARWE Carentel – Premium-Autovermietung am Flughafen München', 'AARWE Carentel – Premium car rental at Munich Airport'), L('Mietwagen am Flughafen München: Economy, Limousine, SUV, Luxus und Premium. Online anfragen, am Terminal abholen.', 'Car rental at Munich Airport: economy, sedan, SUV, luxury and premium. Request online, pick up at the terminal.'))
+  useSEO(L('ARWE Carrental – Premium-Autovermietung am Flughafen München', 'ARWE Carrental – Premium car rental at Munich Airport'), L('Mietwagen am Flughafen München: Economy, Limousine, SUV, Luxus und Premium. Online anfragen, am Terminal abholen.', 'Car rental at Munich Airport: economy, sedan, SUV, luxury and premium. Request online, pick up at the terminal.'))
   return (
     <>
       <Hero />

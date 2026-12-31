@@ -22,7 +22,7 @@ export default function Booking() {
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle')
   const [done, setDone] = useState(null)
-  useSEO(L('Buchungsanfrage – AARWE Carentel', 'Booking request – AARWE Carentel'), '')
+  useSEO(L('Buchungsanfrage – ARWE Carrental', 'Booking request – ARWE Carrental'), '')
 
   if (!car && !done) return <Navigate to="/fleet" replace />
   const dateErr = validateSearch(search)

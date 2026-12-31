@@ -7,7 +7,7 @@ export function downloadIcs({ reference, carName, locationName, pickupDate, pick
     'VERSION:2.0',
     `PRODID:-//${brand}//Booking//EN`,
     'BEGIN:VEVENT',
-    `UID:${reference}@aarwe-carentel`,
+    `UID:${reference}@arwecarental`,
     `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').split('.')[0]}Z`,
     `DTSTART:${stamp(pickupDate, pickupTime)}`,
     `DTEND:${stamp(returnDate, returnTime)}`,

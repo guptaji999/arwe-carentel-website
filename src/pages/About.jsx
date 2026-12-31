@@ -8,7 +8,7 @@ import { CATEGORIES, FLEET, SITE } from '../data/site'
 
 export default function About() {
   const { L } = useLang()
-  useSEO(L('Über uns – AARWE Carentel Flughafen München', 'About us – AARWE Carentel Munich Airport'), L('AARWE CARENTEL SERVICES GMBH – Premium-Autovermietung am Flughafen München.', 'AARWE CARENTEL SERVICES GMBH – premium car rental at Munich Airport.'))
+  useSEO(L('Über uns – ARWE Carrental Flughafen München', 'About us – ARWE Carrental Munich Airport'), L('ARWE CARRENTAL SERVICE GMBH – Premium-Autovermietung am Flughafen München.', 'ARWE CARRENTAL SERVICE GMBH – premium car rental at Munich Airport.'))
   const stats = [
     [CATEGORIES.length, L('Fahrzeugklassen', 'Vehicle classes')],
     [FLEET.length, L('Fahrzeugmodelle', 'Vehicle models')],
@@ -21,7 +21,7 @@ export default function About() {
   ]
   return (
     <>
-      <PageHeader title={L('Über AARWE', 'About AARWE')} />
+      <PageHeader title={L('Über ARWE', 'About ARWE')} />
       <section className="on-light bg-white py-20">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2">
           <div>

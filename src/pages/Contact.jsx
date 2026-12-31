@@ -12,7 +12,7 @@ export default function Contact() {
   const { L, lang } = useLang()
   const [f, setF] = useState(empty)
   const [status, setStatus] = useState('idle')
-  useSEO(L('Kontakt – AARWE Carentel Flughafen München', 'Contact – AARWE Carentel Munich Airport'), L('Kontaktieren Sie AARWE Carentel am Flughafen München.', 'Contact AARWE Carentel at Munich Airport.'))
+  useSEO(L('Kontakt – ARWE Carrental Flughafen München', 'Contact – ARWE Carrental Munich Airport'), L('Kontaktieren Sie ARWE Carrental am Flughafen München.', 'Contact ARWE Carrental at Munich Airport.'))
   const set = (k) => (e) => setF({ ...f, [k]: e.target.type === 'checkbox' ? e.target.checked : e.target.value })
 
   const submit = async (e) => {

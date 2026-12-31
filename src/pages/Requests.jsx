@@ -14,7 +14,7 @@ import { downloadIcs } from '../lib/ics'
 export default function Requests() {
   const { L, money, fmtDate } = useLang()
   const { requests, removeRequest } = useBooking()
-  useSEO(L('Meine Anfragen – AARWE Carentel', 'My requests – AARWE Carentel'), '')
+  useSEO(L('Meine Anfragen – ARWE Carrental', 'My requests – ARWE Carrental'), '')
   const f = (d, t) => fmtDate(combine(d, t), { dateStyle: 'medium', timeStyle: 'short' })
   return (
     <>

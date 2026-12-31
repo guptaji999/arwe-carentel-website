@@ -21,7 +21,7 @@ export default function CarDetail() {
   const [editDates, setEditDates] = useState(false)
   const [error, setError] = useState(null)
 
-  useSEO(car ? `${car.name} mieten – AARWE Carentel` : 'AARWE Carentel', car ? L(`${car.name} am Flughafen München mieten, ab ${car.price} € pro Tag inkl. MwSt.`, `Rent the ${car.name} at Munich Airport from €${car.price} per day incl. VAT.`) : '')
+  useSEO(car ? `${car.name} mieten – ARWE Carrental` : 'ARWE Carrental', car ? L(`${car.name} am Flughafen München mieten, ab ${car.price} € pro Tag inkl. MwSt.`, `Rent the ${car.name} at Munich Airport from €${car.price} per day incl. VAT.`) : '')
 
   useEffect(() => {
     if (car && carId !== car.id) { setCarId(car.id); setExtras([]) }
